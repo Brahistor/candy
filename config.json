@@ -1,0 +1,21 @@
+{
+  "showAds": true,
+  "clicksBeforeInterstitial": 2,
+  "iron": {
+    "appKey": "85460dcd",
+    "enableRV": true,
+    "enableIS": true,
+    "enableBN": true,
+    "userId": "test_user_123"
+  },
+  "banner": {
+    "size": "BANNER",
+    "position": "BOTTOM",
+    "autoLoad": true
+  },
+  "units": {
+    "interstitialPlacement": "DefaultInterstitial",
+    "rewardedPlacement": "DefaultRewardedVideo",
+    "bannerPlacement": "DefaultBanner"
+  }
+}
